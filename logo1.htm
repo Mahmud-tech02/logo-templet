@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple logo</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 95%;
+            height: 95vh;
+            position: relative;
+        }
+        .img img{
+            width: 400px;
+            position: absolute;
+            left: 400px;
+            top: 200px;
+        }
+        .point-1{
+            width: 9px;
+            height: 9px;
+            background: black;
+            border-radius: 50%;
+            position: absolute;
+            top: 271px;
+            left: 396px;
+            z-index: 99;
+        }
+        .point-2{
+            width: 9px;
+            height: 9px;
+            background: black;
+            border-radius: 50%;
+            position: absolute;
+            top: 270px;
+            left: 800px;
+            z-index: 99;
+        }
+        .text{
+            position: absolute;
+            font-size: 19px;
+            font-style: italic;
+            top: 250px;
+            left: 550px;
+            letter-spacing: 1.9px;
+        }
+        .text span{
+        color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="text"><p>Bi<span>s</span>millah</p></div>
+        <div class="point-1"></div>
+        <div class="point-2"></div>
+        <div class="img"><img src="Hartbeet.png" alt=""></div>
+    </div>
+</body>
+</html>
